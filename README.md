@@ -1,0 +1,7 @@
+# One Positive Score Suffices for Minimax Best-of-N Selection
+
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/one-positive-reference.html) | [DOI](https://doi.org/10.5281/zenodo.25832076)
+
+A verifier ranks a correct candidate above an incorrect one with probability A ≥ 1/2. What accuracy can a selector guarantee among N independent candidates with base accuracy p? With the score distribution, p and A known, the minimax accuracy is (p/s)(1-(1-s)^N) where s=p+2(1-p)(1-A). A single independent score drawn conditional on correctness attains this entire curve without knowing any of these inputs. If at most two candidates beat the reference score, take the highest score. Otherwise sample two uniformly from those that beat it and take the lower score of the pair. We prove the guarantee by decomposing accuracy into squares and show that the rank probabilities are uniquely forced. Without a reference, even knowing p and the score distribution, the best simultaneous fraction of the curve is asymptotically 2/log min(N,1/p). We quantify the value of a labeled pilot, give a single guarantee across all budgets for a reused reference bank, and determine the rate of calibration from unlabeled scores when A is known. A study of six mathematical verifiers illustrates the tradeoff between mean accuracy and avoiding task-specific declines.
+
+Keywords: best-of-N, verifier AUC, test-time scaling, reward hacking, robust selection, positive calibration
